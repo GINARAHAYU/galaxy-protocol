@@ -1,0 +1,2 @@
+:root { --primary: #7b2cbf; --secondary: #e0aaff; --bg: #0d0221; --text: #f0e6ff; }
+body { background: var(--bg); color: var(--text); }
